@@ -1,0 +1,2 @@
+
+If anyone is interested in contributing to this project, the most helpful addition would be something to automatically determine how long a video is, so that the user does not have to manually input this. The next addition would be a better interval randomizer, because at the moment, it just chooses a random interval which is used every time. Thanks!
